@@ -1,0 +1,12 @@
+feature,importance
+room_type_Private room,0.73266757
+availability_365,0.6416403
+amenity_score,0.5760877
+neighbourhood_group_Queens,0.4809384
+neighbourhood_group_Manhattan,0.37633225
+neighbourhood_group_Brooklyn,0.36321843
+neighbourhood_group_Bronx,0.32296875
+room_type_Shared room,0.25745288
+room_type_Entire home/apt,0.25199416
+neighbourhood_group_Staten Island,0.25199306
+number_of_reviews,0.18815774
